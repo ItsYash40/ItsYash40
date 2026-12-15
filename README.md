@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Animated header: Debajyoti Bhakta — Data Engineer in the making" />
+<img src="assets/hero.svg" width="100%" alt="Animated header: Debajyoti Bhakta - Data Engineer in the making" />
 
 <br/>
 
@@ -8,7 +8,7 @@
 
 # Hey, I'm Debajyoti Bhakta 👋
 
-### Data Engineering • Software Development • AI/ML
+### Data Engineering • Software Development • Gen AI
 
 *Building reliable data systems and practical technology that solves real problems.*
 
