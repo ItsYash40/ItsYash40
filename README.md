@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="assets/profile.webp" width="170" alt="Debajyoti Bhakta" style="border-radius:50%;" />
+<!-- <img src="assets/profile.webp" width="170" alt="Debajyoti Bhakta" style="border-radius:50%;" /> -->
 
 # Hey, I'm Debajyoti Bhakta 👋
 
