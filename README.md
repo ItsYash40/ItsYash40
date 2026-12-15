@@ -1,64 +1,81 @@
-<h1 align="center">Hi 👋, I'm Debajyoti Bhakta</h1>
-<h3 align="center">A passionate Software Engineer from India</h3>
+<div align="center">
 
-<img align="right" alt="coding" width="400"
-    src="https://miro.medium.com/v2/resize:fit:1360/1*nWQ_U5NKEfNeGCTfh_2-Mw.gif">
+<img src="assets/hero.svg" width="100%" alt="Animated header: Debajyoti Bhakta — Data Engineer in the making" />
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=itsyash40&label=Profile%20views&color=0e75b6&style=flat"
-        alt="itsyash40" /> </p>
+<br/>
 
-- 📫 How to reach me **debajyotitech04@gmail.com**
+<img src="assets/profile.webp" width="170" alt="Debajyoti Bhakta" style="border-radius:50%;" />
 
-- ⚡ Fun fact **"Hello, World!" has more variants than Shakespeare's plays!**
+# Hey, I'm Debajyoti Bhakta 👋
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-    <a href="https://www.linkedin.com/in/debajyoti-bhakta-a49659287/" target="blank"><img
-            align="center"
-            src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
-            alt="https://www.linkedin.com/in/debajyoti-bhakta-a49659287/" height="30" width="40" /></a>
-    <a href="https://www.instagram.com/coder.debajyoti/" target="blank"><img align="center"
-            src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg"
-            alt="https://www.instagram.com/accounts/edit/" height="30" width="40" /></a>
-    <a href="https://leetcode.com/u/Debajyoti_Bhakta/" target="blank"><img align="center"
-            src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg"
-            alt="https://leetcode.com/u/debajyoti_bhakta/" height="30" width="40" /></a>
-    <a href="https://discord.com/channels/@me" target="blank"><img align="center"
-            src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg"
-            alt="https://discord.com/channels/@me" height="30" width="40" /></a>
-</p>
+### Data Engineering • Software Development • AI/ML
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg"
-            alt="bootstrap" width="40" height="40" /> </a> <a href="https://www.w3schools.com/css/" target="_blank"
-        rel="noreferrer"> <img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg"
-            alt="css3" width="40" height="40" /> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-        <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40" /> </a>
-    <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg"
-            alt="html5" width="40" height="40" /> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java"
-            width="40" height="40" /> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"
-        target="_blank" rel="noreferrer"> <img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
-            alt="javascript" width="40" height="40" /> </a> <a href="https://nodejs.org" target="_blank"
-        rel="noreferrer"> <img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg"
-            alt="nodejs" width="40" height="40" /> </a> <a href="https://www.python.org" target="_blank"
-        rel="noreferrer"> <img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"
-            alt="python" width="40" height="40" /> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg"
-            alt="react" width="40" height="40" /> </a> </p>
+*Building reliable data systems and practical technology that solves real problems.*
 
-<p><img align="left"
-        src="https://github-readme-stats.vercel.app/api/top-langs?username=itsyash40&show_icons=true&locale=en&layout=compact"
-        alt="itsyash40" /></p>
+[![GitHub followers](https://img.shields.io/github/followers/ItsYash40?style=for-the-badge&logo=github&label=Followers)](https://github.com/ItsYash40)
+[![GitHub stars](https://img.shields.io/github/stars/ItsYash40?style=for-the-badge&logo=github&label=Total%20Stars)](https://github.com/ItsYash40?tab=repositories)
+[![Profile Views](https://komarev.com/ghpvc/?username=ItsYash40&style=for-the-badge&color=0e75b6)](https://github.com/ItsYash40)
 
-<p>&nbsp;<img align="center"
-        src="https://github-readme-stats.vercel.app/api?username=itsyash40&show_icons=true&locale=en" alt="itsyash40" />
-</p>
+</div>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=itsyash40&" alt="itsyash40" /></p>
+---
+
+## 👨‍💻 About Me
+
+- 🎓 Computer Science undergraduate, graduating in 2027.
+- 🔭 Focused on **Data Engineering**, backend development, and applied AI.
+- 🌱 Currently strengthening **Python, SQL, PySpark, ETL/ELT, cloud, and system design**.
+- 🧪 Interested in building end-to-end data pipelines, MLOps workflows, and AI-powered products.
+- 🤝 Enjoy collaborating, leading student initiatives, and helping peers learn.
+- ⚡ I believe in learning by building, testing, and improving.
+
+## 🧰 Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,react,nodejs,fastapi,mongodb,mysql,postgres,aws,docker,kubernetes,jenkins,git,github,linux&perline=9" alt="Technology stack icons" />
+
+</div>
+
+## 🚀 Featured Work
+
+| Project | What it does | Tech |
+|---|---|---|
+| **Finboard – Mutual Fund Onboarding** | KYC extraction, validation, and audit-focused onboarding workflow. | Python · OCR · SQL |
+| **SmartCreditAI** | Loan-default prediction pipeline with API and data-quality/drift monitoring. | Python · FastAPI · PostgreSQL |
+| **DharaAI** | Smart agriculture concept using sensor data and AI-assisted crop recommendations. | ESP32 · React · Python |
+| **Grid Pulse** | Smart-meter data pipeline organized around Bronze/Silver/Gold layers. | FastAPI · React · Data Engineering |
+
+> Pin your best repositories on your GitHub profile and update the project links above with the exact repository URLs.
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ItsYash40&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&include_all_commits=true" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItsYash40&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most used languages" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=ItsYash40&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
+## 🐍 Contribution Journey
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/ItsYash40/ItsYash40/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" />
+</div>
+
+## 📫 Let's Connect
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-ItsYash40-181717?style=for-the-badge&logo=github)](https://github.com/ItsYash40)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/)
+
+<br/>
+
+*“Consistency turns curiosity into capability.”*
+
+</div>
