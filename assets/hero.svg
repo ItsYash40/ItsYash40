@@ -1,10 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-  <title id="title">DEBAJYOTI BHAKTA - Data Engineering, Software Development & Gen AI </title>
+  <title id="title">DEBAJYOTI BHAKTA - Data Engineering, Software Development and Gen AI </title>
   <desc id="desc">Animated dark navy and blue gradient banner with a glowing grid, orbiting accents, and the title Hello, I'm Debajyoti Bhakta.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#07111f"/>
       <stop offset="55%" stop-color="#102a43"/>
+      
       <stop offset="100%" stop-color="#123d5a"/>
     </linearGradient>
     <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
